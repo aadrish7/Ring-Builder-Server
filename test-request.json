@@ -1,0 +1,16 @@
+{
+    "profile": {
+        "email": "test@example.com",
+        "phone_number": "+1234567890",
+        "first_name": "John",
+        "last_name": "Doe"
+    },
+    "event": {
+        "properties": {
+            "model_id": "ring-model-123",
+            "ring_size": "7",
+            "metal_type": "gold",
+            "stone_type": "diamond"
+        }
+    }
+}
